@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Exo 2', 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #16213e 100%);
+  color: #ffffff;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Cyber Grid Background */
+.cyber-grid {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(rgba(0, 212, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 212, 255, 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: -1;
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Glassmorphism utility classes */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glass-dark {
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Neon button effects */
+.btn-neon {
+  position: relative;
+  background: transparent;
+  border: 2px solid #00d4ff;
+  color: #00d4ff;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.btn-neon:hover {
+  background: #00d4ff;
+  color: #000;
+  box-shadow: 0 0 20px #00d4ff, inset 0 0 20px #00d4ff;
+  text-shadow: none;
+}
+
+.btn-neon:active {
+  transform: scale(0.95);
+}
+
+/* Futuristic form inputs */
+.input-cyber {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.input-cyber:focus {
+  border-color: #00d4ff;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.input-cyber::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Card 3D effects */
+.card-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease;
+}
+
+.card-3d:hover {
+  transform: rotateY(5deg) rotateX(5deg);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(26, 26, 46, 0.3);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #00d4ff, #8a2be2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(45deg, #8a2be2, #ff1493);
+}
+
+/* Loading spinner */
+.spinner {
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-top: 2px solid #00d4ff;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Text effects */
+.text-glow {
+  text-shadow: 0 0 10px currentColor;
+}
+
+.text-neon {
+  color: #00d4ff;
+  text-shadow: 0 0 10px #00d4ff;
+}
+
+.text-neon-blue {
+  color: #00d4ff;
+}
+
+.text-neon-purple {
+  color: #8a2be2;
+}
+
+.text-neon-pink {
+  color: #ff1493;
+}
+
+.text-neon-green {
+  color: #39ff14;
+}
+
+.border-neon-blue\/20 {
+  border-color: rgba(0, 212, 255, 0.2);
+}
+
+.border-neon-purple\/20 {
+  border-color: rgba(138, 43, 226, 0.2);
+}
+
+.border-neon-pink\/20 {
+  border-color: rgba(255, 20, 147, 0.2);
+}
+
+.border-neon-blue\/30 {
+  border-color: rgba(0, 212, 255, 0.3);
+}
+
+.border-neon-purple\/30 {
+  border-color: rgba(138, 43, 226, 0.3);
+}
+
+.border-neon-pink\/30 {
+  border-color: rgba(255, 20, 147, 0.3);
+}
+
+.border-neon-blue\/40 {
+  border-color: rgba(0, 212, 255, 0.4);
+}
+
+.border-neon-purple\/40 {
+  border-color: rgba(138, 43, 226, 0.4);
+}
+
+.border-neon-pink\/40 {
+  border-color: rgba(255, 20, 147, 0.4);
+}
+
+.border-neon-blue {
+  border-color: #00d4ff;
+}
+
+.border-neon-purple {
+  border-color: #8a2be2;
+}
+
+.border-neon-pink {
+  border-color: #ff1493;
+}
+
+.bg-neon-blue\/10 {
+  background-color: rgba(0, 212, 255, 0.1);
+}
+
+.bg-cyber-gray\/30 {
+  background-color: rgba(40, 40, 60, 0.3);
+}
+
+.bg-neon-green\/20 {
+  background-color: rgba(57, 255, 20, 0.2);
+}
+
+.border-neon-green\/20 {
+  border-color: rgba(57, 255, 20, 0.2);
+}
+
+.border-neon-green\/50 {
+  border-color: rgba(57, 255, 20, 0.5);
+}
+
+.border-neon-green {
+  border-color: #39ff14;
+}
+
+.bg-cyber-gray\/20 {
+  background-color: rgba(40, 40, 60, 0.2);
+}
+
+.hover\:bg-cyber-gray\/30:hover {
+  background-color: rgba(40, 40, 60, 0.3);
+}
+
+/* Line clamp utilities */
+.line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+/* Additional shadow utilities */
+.shadow-neon-blue\/20 {
+  --tw-shadow: 0 25px 50px -12px rgba(0, 212, 255, 0.2);
+  --tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+/* Orbitron font utility */
+.font-orbitron {
+  font-family: 'Orbitron', monospace;
+}
+
+/* Custom animations for modals and overlays */
+.modal-backdrop {
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(5px);
+}
+
+/* Responsive design helpers */
+@media (max-width: 768px) {
+  .cyber-grid {
+    background-size: 30px 30px;
+  }
+}
